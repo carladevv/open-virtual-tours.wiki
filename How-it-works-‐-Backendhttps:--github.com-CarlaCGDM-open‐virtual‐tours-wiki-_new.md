@@ -92,7 +92,7 @@ The endpoints of the application for each resource.
 ### Environment, Exhibit, Panel
 ```mermaid
 ---
-title: Environment, Exhibit and Panel resource endpoints
+title: Environment, Model and Panel resource endpoints
 ---
 graph TD;
 SetupFile--> |NEW Example data| ResourceModel;
