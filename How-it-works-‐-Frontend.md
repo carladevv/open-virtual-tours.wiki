@@ -1,7 +1,6 @@
 React.js frontend explanation.
 ```mermaid
 graph TD;
-WebGL-->three-js;
 three-js-->react-three/fiber;
 react-three/fiber-->ReactJSApp;
 react-router-dom-->ReactJSApp;
