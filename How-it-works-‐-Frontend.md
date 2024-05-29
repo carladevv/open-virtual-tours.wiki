@@ -1,1 +1,1 @@
-React.js frontend.
+React.js frontend explanation.
