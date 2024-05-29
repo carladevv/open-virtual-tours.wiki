@@ -1,6 +1,9 @@
-## General structure
+## Structure and dependencies
 The backend of the application consists of a Node.js express server and a MongoDB database.
 ```mermaid
+---
+title: Backend API
+---
 graph TD;
 id1[(MongoDB)] <-->|mongoose| id2[NodeJSApp]
 express-->id2[NodeJSApp];
@@ -19,11 +22,77 @@ morgan: Handles file upload.
 
 jsonwebtoken: Allows us to secure routes and offer authentication.
 ## Data structure
-ER Diagram
+```mermaid
+---
+title: ER diagram
+---
+erDiagram
+    CONFIG
+    CONFIG {
+string authorName
+        string authorEmail
+        string title
+        string description
+        string theme
+    }
+    ENVIRONMENT }o--o{ PANEL : contains
+ENVIRONMENT  }o--o{  EXHIBIT : contains
+ENVIRONMENT  }o--||  USER : contains
+USER  }o--||  ROLE : contains
+    ENVIRONMENT {
+        string name
+string description
+        string modelURL
+string imgURL
+string pathURL
+string modelAuthor
+string modelLicense
+USER uploadedBy
+array[EXHIBIT] exhibitSlots
+array[PANEL] panelSlots
+timestamp createdAt
+timestamp updatedAt
+    }
+    PANEL {
+        string name
+        string description
+string imgURL
+string imgAuthor
+string imgLicense
+timestamp createdAt
+timestamp updatedAt
+    }
+EXHIBIT {
+        string name
+        string description
+string modelURL
+string imgURL
+string modelAuthor
+string modelLicense
+timestamp createdAt
+timestamp updatedAt
+    }
+USER {
+        string username
+        string email
+string password
+array[ROLE] roles
+timestamp createdAt
+timestamp updatedAt
+    }
+ROLE {
+        string name
+timestamp createdAt
+timestamp updatedAt
+    }
+```
 ## API Endpoints
 The endpoints of the application for each resource.
 ### Environment, Exhibit, Panel
 ```mermaid
+---
+title: Environment, Exhibit and Panel resource endpoints
+---
 graph TD;
 SetupFile--> |NEW Example data| ResourceModel;
 ResourceModel-->resource.controller;
@@ -38,6 +107,9 @@ resource.routes--> |DELETE| deleteOne;
 ```
 ### User
 ```mermaid
+---
+title: User and Auth resource endpoints
+---
 graph TD;
 SetupFile--> |NEW Superuser| UserModel;
 SetupFile--> |NEW Admin, Editor| RoleModel;
@@ -56,6 +128,9 @@ auth.routes--> |POST| signIn;
 ```
 ### Config
 ```mermaid
+---
+title: Config resource endpoints
+---
 graph TD;
 SetupFile--> |NEW Singleton| ConfigModel;
 ConfigModel-->config.controller;
