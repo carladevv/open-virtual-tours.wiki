@@ -89,7 +89,7 @@ timestamp updatedAt
 ```
 ## API Endpoints
 The endpoints of the application for each resource.
-### Environment, Exhibit, Panel
+### Environment, Model, Panel
 ```mermaid
 ---
 title: Environment, Model and Panel resource endpoints
