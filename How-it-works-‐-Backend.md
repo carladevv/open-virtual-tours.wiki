@@ -42,6 +42,7 @@ USER  }o--||  ROLE : contains
     ENVIRONMENT {
         string name
 string description
+boolean isUsed
         string modelURL
 string imgURL
 string pathURL
