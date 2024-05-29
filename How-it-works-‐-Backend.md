@@ -22,43 +22,19 @@ jsonwebtoken: Allows us to secure routes and offer authentication.
 ER Diagram
 ## API Endpoints
 The endpoints of the application for each resource.
-### Environment
+### Environment, Exhibit, Panel
 ```mermaid
 graph TD;
-EnvironmentModel-->environment.controller;
-environment.controller-->environment.routes;
-environment.routes--> |POST| createOne;
-environment.routes--> |GET| getOne;
-environment.routes--> |GET| getAll;
-environment.routes--> |GET| getPage;
-environment.routes--> |PUT| updateOne;
-environment.routes--> |DELETE| deleteOne;
-```
-### Exhibit
-```mermaid
-graph TD;
-ExhibitModel-->exhibit.controller;
-exhibit.controller-->exhibit.routes;
-exhibit.routes--> |POST| createOne;
-exhibit.routes--> |GET| getOne;
-exhibit.routes--> |GET| getArray;
-exhibit.routes--> |GET| getAll;
-exhibit.routes--> |GET| getPage;
-exhibit.routes--> |PUT| updateOne;
-exhibit.routes--> |DELETE| deleteOne;
-```
-### Panel
-```mermaid
-graph TD;
-PanelModel-->panel.controller;
-panel.controller-->panel.routes;
-panel.routes--> |POST| createOne;
-panel.routes--> |GET| getOne;
-panel.routes--> |GET| getArray;
-panel.routes--> |GET| getAll;
-panel.routes--> |GET| getPage;
-panel.routes--> |PUT| updateOne;
-panel.routes--> |DELETE| deleteOne;
+SetupFile--> |NEW Example data| ResourceModel;
+ResourceModel-->resource.controller;
+resource.controller-->resource.routes;
+resource.routes--> |POST| createOne;
+resource.routes--> |GET| getOne;
+resource.routes--> |GET| getArray;
+resource.routes--> |GET| getAll;
+resource.routes--> |GET| getPage;
+resource.routes--> |PUT| updateOne;
+resource.routes--> |DELETE| deleteOne;
 ```
 ### User
 ```mermaid
