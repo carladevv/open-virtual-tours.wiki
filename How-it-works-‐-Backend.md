@@ -1,10 +1,10 @@
 The backend of the application consists of a Node.js server and a MongoDB database. 
 ```mermaid
 graph TD;
-Mongoose-->NodeJSApp;
-MongoDBDatabase-->Mongoose;
+mongoose-->NodeJSApp;
+MongoDBDatabase-->mongoose;
 express-->NodeJSApp;
 cors-->NodeJSApp;
 morgan-->NodeJSApp;
-NodeJSApp-->DockerContainer;
+NodeJSApp-->HTTPResponse;
 ```
