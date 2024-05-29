@@ -80,7 +80,7 @@ timestamp updatedAt
     }
 ```
 ## API Endpoints
-The endpoints of the application for each resource.
+The API offers all the endpoints that are needed for the end users to be able to view the tour as well as for the admin and editor users to login/logout, create new users and edit the contents of the tour and the containing website as they see fit. 
 ### Environment, Model, Panel
 ```mermaid
 ---
