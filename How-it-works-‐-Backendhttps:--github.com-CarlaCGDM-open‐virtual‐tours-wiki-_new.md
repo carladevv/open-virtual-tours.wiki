@@ -1,5 +1,5 @@
 ## Structure and dependencies
-The backend of the application consists of a Node.js express server and a MongoDB database.
+The backend of the application holds a basic Node.js REST API built with [express](https://www.npmjs.com/package/express) that connects to a MongoDB database through [mongoose](https://www.npmjs.com/package/mongoose). It includes secure authentication through [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken) and handles Same-Origin Policy and file upload through the [cors](https://www.npmjs.com/package/cors) and [multer](https://www.npmjs.com/package/multer) packages.
 ```mermaid
 ---
 title: Backend API
@@ -8,20 +8,12 @@ graph TD;
 id1[(MongoDB)] <-->|mongoose| id2[NodeJSApp]
 express-->id2[NodeJSApp];
 cors-->id2[NodeJSApp];
-morgan-->id2[NodeJSApp];
+multer-->id2[NodeJSApp];
 jsonwebtoken-->id2[NodeJSApp];
 id2[NodeJSApp]<-->|POST, GET, PUT, DELETE| HTTPRequest;
 ```
-mongoose: Makes DB connection and requests to MongoDB easier.
-
-express: Allows us to turn our node.js app into a server.
-
-cors: Handles same origin policy for browser requests.
-
-morgan: Handles file upload.
-
-jsonwebtoken: Allows us to secure routes and offer authentication.
-## Data structure
+## DB Resources
+The MongoDB database holds all the information regarding the tour's environment as well as the 3D models and image panels on storage and on display. Additionally, it stores user data and contains a 'configuration' singleton object with the information that will be displayed on the tour's welcome page. 
 ```mermaid
 ---
 title: ER diagram
