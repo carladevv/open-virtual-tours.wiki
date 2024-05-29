@@ -1,0 +1,1 @@
+Explanation of the deployment in AWS and DigitalOcean
