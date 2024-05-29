@@ -36,13 +36,13 @@ string authorName
         string theme
     }
     ENVIRONMENT }o--o{ PANEL : contains
-ENVIRONMENT  }o--o{  EXHIBIT : contains
+ENVIRONMENT  }o--o{  MODEL : contains
 ENVIRONMENT  }o--||  USER : contains
 USER  }o--||  ROLE : contains
     ENVIRONMENT {
         string name
 string description
-boolean isUsed
+boolean isSelected
         string modelURL
 string imgURL
 string pathURL
@@ -63,7 +63,7 @@ string imgLicense
 timestamp createdAt
 timestamp updatedAt
     }
-EXHIBIT {
+MODEL {
         string name
         string description
 string modelURL
