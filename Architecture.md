@@ -20,32 +20,28 @@ NginXServer<--> |HTTP requests| id2[NodeJSApp];
 ### ER diagram
 ```mermaid
 erDiagram
-    CONFIG
+    CONFIG }o--||  ENVIRONMENT : contains
     CONFIG {
-string authorName
-        string authorEmail
-        string title
-        string description
-        string theme
+        string contactEmail
+
+        string themeURL
+        string tourTitle
+        string tourDescription
+        ENVIRONMENT tourEnvironment
     }
     ENVIRONMENT }o--o{ PANEL : contains
 ENVIRONMENT  }o--o{  MODEL : contains
-ENVIRONMENT  }o--||  USER : contains
 USER  }o--||  ROLE : contains
     ENVIRONMENT {
         string name
 string description
-boolean isSelected
         string modelURL
 string imgURL
-string pathURL
-string modelAuthor
-string modelLicense
-USER uploadedBy
-array[EXHIBIT] exhibitSlots
-array[PANEL] panelSlots
-timestamp createdAt
-timestamp updatedAt
+string author
+string license
+
+arr[MODEL] modelSlots
+arr[PANEL] panelSlots
     }
     PANEL {
         string name
@@ -53,8 +49,6 @@ timestamp updatedAt
 string imgURL
 string imgAuthor
 string imgLicense
-timestamp createdAt
-timestamp updatedAt
     }
 MODEL {
         string name
@@ -63,21 +57,15 @@ string modelURL
 string imgURL
 string modelAuthor
 string modelLicense
-timestamp createdAt
-timestamp updatedAt
     }
 USER {
         string username
         string email
 string password
-array[ROLE] roles
-timestamp createdAt
-timestamp updatedAt
+arr[ROLE] roles
     }
 ROLE {
         string name
-timestamp createdAt
-timestamp updatedAt
     }
 ```
 ## Backend API
@@ -91,6 +79,8 @@ resource.routes--> |POST| createOne;
 resource.routes--> |GET| getOne;
 resource.routes--> |GET| getArray;
 resource.routes--> |GET| getAll;
+resource.routes--> |GET| getSearch;
+resource.routes--> |GET| getSorted;
 resource.routes--> |GET| getPage;
 resource.routes--> |PUT| updateOne;
 resource.routes--> |DELETE| deleteOne;
