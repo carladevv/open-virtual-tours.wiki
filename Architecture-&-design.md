@@ -79,7 +79,6 @@ resource.routes--> |POST| createOne;
 resource.routes--> |GET| getOne;
 resource.routes--> |GET| getAll;
 resource.routes--> |GET| getFiltered;
-resource.routes--> |GET| getPage;
 resource.routes--> |PUT| updateOne;
 resource.routes--> |DELETE| deleteOne;
 ```
