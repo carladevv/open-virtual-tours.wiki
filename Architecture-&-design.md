@@ -80,7 +80,6 @@ resource.routes--> |GET| getOne;
 resource.routes--> |GET| getArray;
 resource.routes--> |GET| getAll;
 resource.routes--> |GET| getSearch;
-resource.routes--> |GET| getSorted;
 resource.routes--> |GET| getPage;
 resource.routes--> |PUT| updateOne;
 resource.routes--> |DELETE| deleteOne;
