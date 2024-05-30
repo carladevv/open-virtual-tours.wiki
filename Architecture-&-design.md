@@ -4,7 +4,7 @@ The backend of the application consists of a basic Node.js REST API built with [
 The frontend of the application consists of a React.js single page application that uses the Three.js library through react-three/fiber and react-router-dom to navigate between the main tour and the admin section of the website. The application is built and hosted through an nginx server.
 ```mermaid
 graph TD;
-id1[(MongoDB)] <-->|mongoose pkg| id2[NodeJSApp]
+id1[(MongoDB)] <-->|mongoose| id2[NodeJSApp]
 express--> id2[NodeJSApp];
 cors--> id2[NodeJSApp];
 multer-->id2[NodeJSApp];
@@ -125,8 +125,8 @@ graph TD;
     NodeJSServer--> |Dockerfile| DockerCompose;
     DBVolume-->MongoDB;
     MongoDB--> |Dockerfile| DockerCompose;
-    DockerCompose--> |github actions runner| AWSEC2Instance;
-    ElasticIP-->AWSEC2Instance;
+    DockerCompose--> |github actions runner| VPSInstance;
+    StaticIP-->VPSInstance;
 ```
 ### NginX
 ### Github actions
