@@ -125,7 +125,10 @@ config.routes--> |PUT| updateOne;
 ### File upload
 ## Frontend
 ### API layer
+### Admin page
 ### Login system
+### Parsing GLTF files
+### 
 ## Deployment
 ```mermaid
 graph TD;
