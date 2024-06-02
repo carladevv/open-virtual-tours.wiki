@@ -68,26 +68,3 @@ ROLE {
         string name
     }
 ```
-
-## Frontend
-### API layer
-### Admin page
-### Login system
-### Parsing GLTF files
-### 
-## Deployment
-```mermaid
-graph TD;
-    ReactApp-->NginxServer;
-    SSLCertificate-->NginxServer;
-    NginxServer--> |Dockerfile| DockerCompose;
-    NodeJSServer--> |Dockerfile| DockerCompose;
-    DBVolume-->MongoDB;
-    MongoDB--> |Dockerfile| DockerCompose;
-    DockerCompose--> |github actions runner| VPSInstance;
-    StaticIP-->VPSInstance;
-```
-### NginX
-### Github actions
-### Docker & Docker Compose
-### AWS
