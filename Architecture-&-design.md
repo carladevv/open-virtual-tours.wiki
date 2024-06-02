@@ -82,7 +82,7 @@ resource.routes--> |GET| getFiltered;
 resource.routes--> |PUT| updateOne;
 resource.routes--> |DELETE| deleteOne;
 ```
-### User endpoints
+### User resource endpoints
 ```mermaid
 graph TD;
 SetupFile--> |NEW Superuser| UserModel;
@@ -100,7 +100,7 @@ auth.routes--> |POST| signUp;
 signUp-->createOne;
 auth.routes--> |POST| signIn;
 ```
-### Config endpoints
+### Config resource endpoints
 ```mermaid
 graph TD;
 SetupFile--> |NEW Singleton| ConfigModel;
