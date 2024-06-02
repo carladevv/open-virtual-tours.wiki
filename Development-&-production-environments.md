@@ -1,0 +1,3 @@
+To deploy the application we use the main branch from which we build to the cloud through the pipeline file.
+
+To develop the application locally we need to change a few things to make sure we can still launch it locally. We need to externalize all the relevant variable names to two different .env files that we can swap (.env and .env_dev). We need to create two different docker-compose files that we can launch with different commands, then the rest is handled automatically by the application. In the Dockerfiles we specify a production environment and a development environment.
