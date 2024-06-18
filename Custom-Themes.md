@@ -6,11 +6,13 @@ To allow customization without sacrificing accessibility, Open Virtual Tours off
 
 The themes have been designed to cover a wide range of possible use cases for the application.
 
-<img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/ca5a77ce-2783-43ea-afd3-e1e8db1bd6b9" width="300" />
+<img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/b9af04d0-d5d7-4731-857f-a25f223aa101" width="300" />
 <img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/781e20e7-eaef-4337-b4f3-dd13f1ee8c1e" width="300" />
 <img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/938d760b-27e3-4aa1-8b17-006046f6a2f9" width="300" />
 <img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/537f08a1-3a6c-4072-88a5-42d265861c5a" width="300" />
 <img src="https://github.com/CarlaCGDM/open-virtual-tours/assets/92323990/af1bba3f-6c22-4230-9ce1-8b5f09e703a1" width="300" />
+
+
 
 
 
