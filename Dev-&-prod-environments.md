@@ -10,5 +10,7 @@ First we need to clone the project to our local computer through VSCode.
 To make allow the dev-containers extension to see our running containers, we need to be able to [run docker commands from a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user).
 ## 3. Running the containers
 Making sure we have Docker and docker-compose installed, we run `docker compose -f compose-dev.yaml up --build`. 
-## 4. Developing inside the containers
+## 4. Seeing your containers in VSCode
+We need to switch the context in the dev-containers extension to "default". By default, the context is the one that's used by Docker Desktop, which we are not using.
+## 5. Developing inside the containers
 Follow [this guide](https://code.visualstudio.com/docs/devcontainers/containers).
