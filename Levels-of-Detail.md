@@ -12,3 +12,4 @@ However, Open Virtual Tours also allows for the programmatic creation of LODs th
 # Handling of LODs
 ![LODs handling diagram](https://github.com/user-attachments/assets/2f5f4c31-9b1e-4407-8123-376d00230524)
 
+# Calculating camera distance
